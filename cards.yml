@@ -1,0 +1,11 @@
+build:
+  version: "3.0"
+
+cards:
+  message: "Welcome to EazyBank cards related local APIs "
+  contactDetails:
+    name: "kiran ware - Developer"
+    email: "kiranware@eazybank.com"
+  onCallSupport:
+    - (91) 8805927491
+    - (91) 8805927492a

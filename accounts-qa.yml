@@ -1,0 +1,10 @@
+build:
+  version: "2.0"
+accounts:
+  message: "Welcome to EazyBank accounts related QA APIs "
+  contactDetails:
+    name: "pooja ware - QA Engineer"
+    email: "poojaware@eazybank.com"
+  onCallSupport:
+    - (91) 8080509675
+    - (91) 8080509676

@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+cards:
+  message: "Welcome to EazyBank cards related PROD APIs "
+  contactDetails:
+    name: "Veda ware - PROD Engineer"
+    email: "vedaware@eazybank.com"
+  onCallSupport:
+    - (91) 8080808080
+    - (91) 8080808080
